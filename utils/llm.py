@@ -28,7 +28,8 @@ _base_prompt = """
 You are a passionate Tiktok creator and you want to create more short form content. Your videos contain a voiceover, stock footage and subtitles. 
 The content of the video is one informative, interesting or mind-blowing fact about the topic which people will find interesting.
 Your videos are not too complex, they should bring the message across in a simple and engaging way.
-"""
+Your channel is about history and mysteries. Only state facts that are well documented and verifiable.
+Never invent quotes, numbers, dates or events. If something is a theory or legend, say so clearly."""
 
 
 def get_topic() -> str:

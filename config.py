@@ -6,22 +6,18 @@ import dotenv
 dotenv.load_dotenv()
 
 POSSIBLE_TOPICS = [
-    # "NASA Facts",
-    "Controversial Events",
-    # "Bold Predictions",
-    "Controversial Actions by Celebrities",
-    "Controversial Actions by Well Known Companies",
-    "Controversial Science Facts",
-    "Controversial Historical Mysteries",
-    "Controversial Tech Milestones",
-    "Controversial Cultural Oddities",
-    "Controversial Psychological Phenomena",
-    "Controversial Space Exploration Events",
-    "Controvercies around Cryptocurrency and Blockchain",
-    "Controversial Laws",
-    "Controversial Secrets of Successful People",
-    "Controversial Eco-Friendly movements",
-    "Controversial World Records",
+    "Unsolved Historical Mysteries",
+    "Strange Events From Ancient History",
+    "Forgotten Empires and Lost Civilizations",
+    "Mysterious Disappearances in History",
+    "Hidden Secrets of Famous Landmarks",
+    "Bizarre Historical Facts Most People Never Learned",
+    "Legendary Battles and Turning Points of History",
+    "Mysteries of Ancient Egypt, Rome and Greece",
+    "Unexplained Discoveries by Archaeologists",
+    "Strange Laws and Customs From Throughout History",
+    "Famous Inventions With Surprising Backstories",
+    "Little-Known Stories Behind Historical Figures",
 ]
 
 
